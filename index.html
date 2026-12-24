@@ -1,0 +1,323 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Dear Dylan 𖹭</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 25px 15px;
+  background: #fffdfd;
+  color: #393039;
+  font-family: Georgia, serif;
+}
+
+.contenedor {
+  max-width: 850px;
+  margin: auto;
+}
+
+.portada {
+  text-align: center;
+  padding: 45px 10px;
+}
+
+.portada h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(42px, 9vw, 75px);
+  font-weight: normal;
+  font-style: italic;
+  color: #bd829d;
+  margin: 10px;
+}
+
+.subtitulo {
+  letter-spacing: 5px;
+  font-size: 12px;
+}
+
+.cursiva {
+  font-style: italic;
+  color: #b87996;
+}
+
+.seccion {
+  border: 1.5px solid #302830;
+  padding: 25px;
+  margin: 25px 0;
+  background: white;
+}
+
+h2 {
+  color: #bd829d;
+  font-size: 27px;
+}
+
+p {
+  line-height: 1.8;
+  font-size: 16px;
+}
+
+.frase {
+  background: #f9dce9;
+  border-radius: 20px;
+  padding: 25px;
+  text-align: center;
+  box-shadow: 5px 5px #bd829d;
+  margin: 30px 0;
+}
+
+button {
+  background: #bd829d;
+  color: white;
+  border: none;
+  padding: 15px 28px;
+  border-radius: 30px;
+  font-size: 15px;
+  cursor: pointer;
+  margin: 12px;
+}
+
+button:hover {
+  background: #96647e;
+}
+
+#contador {
+  color: #a76d89;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.oculto {
+  display: none;
+}
+
+.decoracion {
+  text-align: center;
+  color: #d7a4bd;
+  font-size: 28px;
+  letter-spacing: 10px;
+}
+
+/* TEST */
+.quiz {
+  background: #fff0f5;
+  color: #80546b;
+  padding: 25px;
+  border-radius: 20px;
+  text-align: center;
+  margin: 25px auto;
+  max-width: 550px;
+}
+
+.quiz h2 {
+  color: #c4779b;
+}
+
+.question {
+  background: #ffffff;
+  padding: 15px;
+  border-radius: 15px;
+  margin: 18px 0;
+  text-align: left;
+}
+
+.question label {
+  display: block;
+  padding: 7px;
+  cursor: pointer;
+}
+
+#quizResult {
+  color: #c4779b;
+  margin-top: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="contenedor">
+
+<header class="portada">
+  <div class="decoracion">୨୧ ♡ ୨୧</div>
+  <p class="subtitulo">UNA PÁGINA HECHA CON AMOR</p>
+  <h1>My dear Dylan</h1>
+  <p class="cursiva">Mi persona favorita 𖹭</p>
+
+  <h2>HOLAA AMORR 𖹭</h2>
+  <p>Esta página es especialmente para ti.</p>
+
+  <button onclick="
+  document.getElementById('sorpresa').style.display='block';
+  this.style.display='none';
+  ">
+  ENTRAR
+  </button>
+</header>
+
+<div class="seccion" style="text-align:center">
+  <h2>Nuestro primer mes 𖹭</h2>
+  <p>Falta pokito</p>
+  <div id="contador">Calculando...</div>
+  <p>6 de enero de 2027</p>
+</div>
+
+<div id="sorpresa" class="oculto">
+
+  <div class="frase">
+    <h2>ESPERE 1 MES PARA HACER ESTOO</h2>
+    <p>Eres lo mejor que me ha pasado en la vida kzkzk.</p>
+    <p>Hice esta página para ti y azim 𖹭</p>
+  </div>
+
+  <div class="seccion">
+    <h2>My favorite person</h2>
+    <p>
+    Siempre pienso en ti, inkluso kuando duermo aunq eso seria soñar JAKAJAJ
+    </p>
+
+    <p>
+    Te agradezco por existir y ser mi pareja, ahora no me imagino una vida sin ti kzkzk
+    </p>
+  </div>
+
+  <div class="frase">
+    <h2>Te amo</h2>
+    <p>Te eligiria un millon de veces, sin importar cualquier consecuencia 𖹭</p>
+  </div>
+
+  <div class="seccion">
+    <h2>Una carta para el mejor chiko del worlddd</h2>
+
+    <button onclick="
+    document.getElementById('carta').style.display='block';
+    ">
+    ABRIR MI CARTA
+    </button>
+
+    <div id="carta" class="oculto">
+      <p>
+      Te conocí cuando más lo necesitabq
+      </p>
+
+      <p>
+      La distancia para mí no es algo que interfiera con mi amor, porque cada que hablo contigo siento estar a tu lado aunque no sea así.
+      </p>
+
+      <h2>TE AMOOO MUCHÍSIMO KZKZK 𖹭</h2>
+    </div>
+  </div>
+
+  <!-- TEST DE DYLAN -->
+
+  <section class="quiz">
+    <h2>¿Cuánto conoces a Azael? 𖹭</h2>
+    <p>Demuestra cuánto conoces a tu persona favorita...</p>
+
+    <form id="loveQuiz">
+
+      <div class="question">
+        <h3>1. ¿Cuál es el color favorito de Azael?</h3>
+        <label><input type="radio" name="q1" value="0"> Rojo</label>
+        <label><input type="radio" name="q1" value="1"> Azul</label>
+        <label><input type="radio" name="q1" value="0"> Verde</label>
+      </div>
+
+      <div class="question">
+        <h3>2. ¿Cuál es su animal favorito?</h3>
+        <label><input type="radio" name="q2" value="0"> Pingüino</label>
+        <label><input type="radio" name="q2" value="0"> Dragón</label>
+        <label><input type="radio" name="q2" value="1"> Hurón</label>
+      </div>
+
+      <div class="question">
+        <h3>3. ¿Qué le gusta hacer en su tiempo libre?</h3>
+        <label><input type="radio" name="q3" value="0"> Hacer paracaidismo</label>
+        <label><input type="radio" name="q3" value="1"> Dormir</label>
+        <label><input type="radio" name="q3" value="0"> Criar pingüinos</label>
+      </div>
+
+      <div class="question">
+        <h3>4. ¿Qué es lo que más le gusta DE Dylan?</h3>
+        <label><input type="radio" name="q4" value="0"> Su pelo</label>
+        <label><input type="radio" name="q4" value="0"> Su voz</label>
+        <label><input type="radio" name="q4" value="1"> Absolutamente todo azimm</label>
+      </div>
+
+      <button type="button" onclick="checkQuiz()">
+        Enviar respuestas ♡
+      </button>
+
+    </form>
+
+    <h3 id="quizResult"></h3>
+  </section>
+
+</div>
+</div>
+
+<script>
+function cuentaAtras() {
+  const fecha = new Date(2027, 0, 6, 0, 0, 0);
+  const ahora = new Date();
+  const diferencia = fecha - ahora;
+
+  if (diferencia <= 0) {
+    document.getElementById("contador").textContent =
+    "FELIZ PRIMER MES, AMORR 𖹭";
+    return;
+  }
+
+  const dias = Math.floor(diferencia / 86400000);
+  const horas = Math.floor(diferencia / 3600000) % 24;
+  const minutos = Math.floor(diferencia / 60000) % 60;
+  const segundos = Math.floor(diferencia / 1000) % 60;
+
+  document.getElementById("contador").textContent =
+  dias + " días, " + horas + " horas, " +
+  minutos + " minutos y " + segundos + " segundos";
+}
+
+cuentaAtras();
+setInterval(cuentaAtras, 1000);
+
+function checkQuiz() {
+  let score = 0;
+
+  for (let i = 1; i <= 4; i++) {
+    const answer = document.querySelector(
+      'input[name="q' + i + '"]:checked'
+    );
+
+    if (!answer) {
+      document.getElementById("quizResult").textContent =
+      "Te faltan preguntas por responder, azimm ♡";
+      return;
+    }
+
+    score += Number(answer.value);
+  }
+
+  const messages = [
+    "Oztiaqe",
+    "Hay que prestar más atención, azimm JAJAJA",
+    "Vas mejorando, mi cielo ♡",
+    "CASI PERFECTO, TE SABES COSITAS",
+    "¡PERFECTO! CONOCES A TU AZAEL ♡♡"
+  ];
+
+  document.getElementById("quizResult").textContent =
+  score + "/4 — " + messages[score];
+}
+</script>
+
+</body>
+</html>
